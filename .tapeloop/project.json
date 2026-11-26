@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "template": "sky",
+  "pdk": "sky130A",
+  "createdFrom": {
+    "repository": "https://github.com/TinyTapeout/ttsky-verilog-template",
+    "commit": "a42e6662fab316e93b4e26399e21d41664a460b7",
+    "shuttle": "ttsky26d"
+  },
+  "createdAt": "2026-11-26T12:54:01.154Z",
+  "baseline": {
+    "src": "00ec0e0e261480c4"
+  }
+}
